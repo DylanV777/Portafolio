@@ -2,50 +2,107 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi Portafolio Morado</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dylan Castillo — Portafolio</title>
     <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
+ 
 
     <nav class="barra-navegacion">
-        <a href="index.html">Inicio</a>
-        <a href="mascotas.html">Mis Mascotas</a>
+
+        <span class="nav-logo">DC</span>
+        <div class="nav-links">
+            <a href="index.html" class="activo">Inicio</a>
+            <a href="mascotas.html">Mis Mascotas</a>
+        </div>
     </nav>
+ 
 
     <header class="cabecera">
-        <h1>Dylan Castillo</h1>
-        <p>Coder</p>
+
+        <div class="cabecera-inner">
+            <div class="cabecera-badge">Semana 2</div>
+            <h1>Dylan Castillo</h1>
+            <p class="subtitulo">Coder en formación </p>
+        </div>
     </header>
+ 
 
-    <div class="contenido">
-        <section class="tarjeta">
+    <main class="contenido">
+
+        <section class="tarjeta tarjeta-sobre-mi">
             <h2>Sobre mí</h2>
-            <p>¡Hola! Soy un Coder en formación en Riwi, apasionado por el mundo del desarrollo de software y la creación de soluciones digitales. Me encuentro sumergido en el aprendizaje de tecnologías web, enfocado en escribir código limpio y funcional mientras desarrollo mi pensamiento lógico. Soy un entusiasta de los retos técnicos y siempre estoy buscando nuevas formas de mejorar mis habilidades para construir experiencias increíbles.
-</p>
+            <p>¡Hola! Soy un Coder en formación en Riwi, apasionado por el mundo del desarrollo de software
+               y la creación de soluciones digitales. Me encuentro sumergido en el aprendizaje de tecnologías
+               web, enfocado en escribir código limpio y funcional mientras desarrollo mi pensamiento lógico.
+               Soy un entusiasta de los retos técnicos y siempre estoy buscando nuevas formas de mejorar mis
+               habilidades para construir experiencias increíbles.</p>
         </section>
+ 
 
-        <section class="tarjeta">
-            <h2>Mis Proyectos</h2>
-            <ul>
-                <li>Mi primera página web</li>
-                <li>Calculadora básica</li>
-                <li>Gestión de inventario</li>
-            </ul>
+        <section class="seccion-proyectos">
+            <h2 class="seccion-titulo">Mis Proyectos</h2>
+ 
+ 
+            <div class="grid-proyectos">
+ 
+                <article class="tarjeta-proyecto tarjeta-grande">
+    
+                    
+                    <h3>Primera página web</h3>
+                    <p>Mi primer portafolio personal construido con HTML y CSS.</p>
+                    <span class="tag">HTML</span><span class="tag">CSS</span>
+                </article>
+ 
+                <article class="tarjeta-proyecto">
+                    
+                    <h3>Calculadora básica</h3>
+                    <p>Operaciones aritméticas con lógica en Python y diseño limpio.</p>
+                    <span class="tag">Python</span>
+                </article>
+ 
+                <article class="tarjeta-proyecto">
+                    <h3>Gestión de inventario</h3>
+                    <p>Sistema de control de stock con interfaz intuitiva y persistencia de datos.</p>
+                    <span class="tag">Python</span>
+                </article>
+ 
+                <article class="tarjeta-proyecto">
+        
+                    <h3>Galería de mascotas</h3>
+                    <p>Galería organizada con Flexbox y Grid para mostrar mis mascotas.</p>
+                    <span class="tag">CSS Grid</span><span class="tag">Flexbox</span>
+                </article>
+ 
+            </div>
         </section>
+ 
 
-        <section class="tarjeta">
+        <section class="tarjeta tarjeta-contacto">
             <h2>Contacto</h2>
             <form>
-                <label>Nombre:</label><br>
-                <input type="text" placeholder="Escribe tu nombre"><br><br>
-                
-                <label>Correo:</label><br>
-                <input type="email" placeholder="tu@correo.com"><br><br>
-                
-                <button type="submit">Enviar mensaje</button>
+                <div class="form-grupo">
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" type="text" placeholder="Escribe tu nombre">
+                </div>
+                <div class="form-grupo">
+                    <label for="correo">Correo</label>
+                    <input id="correo" type="email" placeholder="tu@correo.com">
+                </div>
+                <button type="submit">Enviar mensaje →</button>
             </form>
         </section>
-    </div>
-
+ 
+    </main>
+ 
+    <footer class="pie">
+        <p>© 2025 Dylan Castillo · Riwi</p>
+    </footer>
+ 
 </body>
 </html>
+ 
