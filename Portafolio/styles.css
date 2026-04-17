@@ -16,11 +16,6 @@
 }
 
 
-*, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
 
 body {
     font-family: var(--font-body);
@@ -396,13 +391,13 @@ button:hover {
         "m3 m4 m2";
 }
 
-/* ✅ grid-area asignado a cada item */
+
 .m1 { grid-area: m1; }
 .m2 { grid-area: m2; }
 .m3 { grid-area: m3; }
 .m4 { grid-area: m4; }
 
-/* m5 y m6 van debajo en flujo automático */
+
 .m5, .m6 {
     height: 180px;
 }
@@ -440,7 +435,7 @@ button:hover {
     border-radius: 20px;
 }
 
-/* ---- Footer ---- */
+
 .pie {
     text-align: center;
     padding: 24px;
