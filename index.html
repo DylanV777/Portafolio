@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dylan Castillo — Portafolio</title>
+    <link rel="stylesheet" href="styles.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="barra-navegacion">
+        <span class="nav-logo">DC</span>
+        <div class="nav-links">
+            <a href="index.html" class="activo">Home</a>
+            <a href="mascotas.html">My pets</a>
+        </div>
+    </nav>
+
+    <header class="cabecera">
+        <div class="cabecera-inner">
+            
+            <h1>Dylan Castillo</h1>
+            <p class="subtitulo">Coder in training</p>
+        </div>
+    </header>
+
+    <main class="contenido">
+
+        <section class="tarjeta tarjeta-sobre-mi">
+            <h2>Sobre mí</h2>
+            <p id="texto-sobre-mi">Hi! I'm a Coder in training at Riwi, passionate about the world of software development and creating digital solutions. I am currently immersed in learning web technologies, focused on writing clean and functional code while developing my logical thinking. I'm an enthusiast of technical challenges and I'm always looking for new ways to improve my skills to build amazing experiences.</p>
+
+  
+            <br>
+            <button onclick="cambiarTexto()">Change text</button>
+
+
+            <button onclick="mostrarMensaje()">Show message</button>
+
+
+            <div id="mensaje-extra">
+                Hi! You can also see my pets in the portfolio.
+            </div>
+        </section>
+
+        <section class="seccion-proyectos">
+            <h2 class="seccion-titulo">My projects</h2>
+
+            <div class="grid-proyectos">
+
+                <article class="tarjeta-proyecto tarjeta-grande">
+                    <a href="https://github.com/DylanV777/Portafolio.git" target="_blank" style="text-decoration: none; color: inherit;">
+                    <h3>My first website</h3>
+                    <p>My first personal portfolio built with HTML, CSS, and JS.</p>
+                    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag"></span>
+                    </a>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <a href="https://github.com/DylanV777/Calculadora.git" target="_blank" style="text-decoration: none; color: inherit;">
+                    <h3>Basic calculator</h3>
+                    <p>Arithmetic operations with logic and clean design using HTML, CSS, and JS.</p>
+                    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+                    </a>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <a href="https://github.com/DylanV777/Gestion_Inventario.git" target="_blank" style="text-decoration: none; color: inherit;">
+                    <h3>Inventory Management</h3>
+                    <p>Stock control system with an intuitive interface and data persistence.</p>
+                    <span class="tag">Python</span>
+                    </a>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <h3>Pets gallery</h3>
+                    <p>Gallery organized with Flexbox and Grid to showcase my pets.</p>
+                    <span class="tag">CSS Grid</span><span class="tag">Flexbox</span>
+
+                </article>
+
+            </div>
+        </section>
+
+        <section class="tarjeta tarjeta-contacto">
+            <h2>Contact</h2>
+            <form>
+                <div class="form-grupo">
+                    <label for="nombre">Name</label>
+                    <input id="nombre" type="text" placeholder="Type your name">
+                </div>
+                <div class="form-grupo">
+                    <label for="correo">E-mail</label>
+                    <input id="correo" type="email" placeholder="example@email.com">
+                </div>
+                <button type="submit">Submit →</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>© 2025 Dylan Castillo · Riwi</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
